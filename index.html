@@ -3,149 +3,259 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kişisel Portfolyo | Eğitim, Gençlik ve Projeler</title>
+  <title>Daphne Youth | Uluslararası Defne Gençlik ve Eğitim Derneği</title>
   <style>
+    :root {
+      --primary: #1b4332;
+      --secondary: #2d6a4f;
+      --bg: #f4f7f5;
+      --card: #ffffff;
+      --text: #1f2933;
+      --muted: #52606d;
+    }
     * {
       box-sizing: border-box;
+    }
+    html {
+      scroll-behavior: smooth;
     }
     body {
       margin: 0;
       font-family: "Segoe UI", Arial, sans-serif;
-      background-color: #f4f7f5;
-      color: #1f2933;
+      background-color: var(--bg);
+      color: var(--text);
       line-height: 1.65;
     }
+    nav {
+      background-color: #ffffff;
+      border-bottom: 1px solid #e2e8e4;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .nav-inner {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      font-weight: 700;
+      color: var(--primary);
+      text-decoration: none;
+      font-size: 1.05rem;
+    }
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text);
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
+    .nav-links a:hover {
+      color: var(--secondary);
+    }
     header {
-      background: linear-gradient(135deg, #1b4332 0%, #2d6a4f 100%);
+      background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
       color: #ffffff;
-      padding: 68px 20px;
+      padding: 76px 20px;
       text-align: center;
     }
     header h1 {
-      margin: 0 0 12px;
-      font-size: 2.3rem;
-      letter-spacing: -0.5px;
+      margin: 0 auto 14px;
+      max-width: 820px;
+      font-size: 2.25rem;
+      line-height: 1.25;
     }
     header p {
-      margin: 0 auto 22px;
+      margin: 0 auto 26px;
       max-width: 720px;
       font-size: 1.08rem;
       opacity: 0.95;
     }
-    .badge {
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+    .btn {
       display: inline-block;
-      background-color: rgba(255, 255, 255, 0.16);
-      border: 1px solid rgba(255, 255, 255, 0.3);
-      padding: 6px 14px;
-      border-radius: 999px;
-      font-size: 0.9rem;
-    }
-    main {
-      max-width: 920px;
-      margin: 40px auto;
-      padding: 0 20px;
-      display: grid;
-      gap: 22px;
-    }
-    section {
-      background: #ffffff;
-      padding: 28px;
-      border-radius: 12px;
-      box-shadow: 0 3px 14px rgba(27, 67, 50, 0.06);
-      border-left: 4px solid #2d6a4f;
-    }
-    h2 {
-      margin-top: 0;
-      margin-bottom: 12px;
-      color: #1b4332;
-      font-size: 1.35rem;
-    }
-    ul {
-      margin: 10px 0 0;
-      padding-left: 20px;
-    }
-    li {
-      margin-bottom: 8px;
-    }
-    .link-btn {
-      display: inline-block;
-      margin-top: 10px;
-      padding: 10px 18px;
-      background-color: #1b4332;
-      color: #ffffff;
-      text-decoration: none;
+      padding: 11px 20px;
       border-radius: 8px;
+      text-decoration: none;
       font-weight: 600;
       font-size: 0.95rem;
     }
-    .link-btn:hover {
-      background-color: #2d6a4f;
+    .btn-light {
+      background-color: #ffffff;
+      color: var(--primary);
+    }
+    .btn-outline {
+      border: 1px solid rgba(255, 255, 255, 0.65);
+      color: #ffffff;
+    }
+    main {
+      max-width: 1040px;
+      margin: 44px auto;
+      padding: 0 20px;
+      display: grid;
+      gap: 24px;
+    }
+    section {
+      background: var(--card);
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 3px 14px rgba(27, 67, 50, 0.06);
+    }
+    h2 {
+      margin-top: 0;
+      margin-bottom: 14px;
+      color: var(--primary);
+      font-size: 1.4rem;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+      margin-top: 14px;
+    }
+    .mini-card {
+      background: var(--bg);
+      padding: 20px;
+      border-radius: 10px;
+      border-top: 3px solid var(--secondary);
+    }
+    .mini-card h3 {
+      margin: 0 0 8px;
+      font-size: 1.08rem;
+      color: var(--primary);
+    }
+    .mini-card p {
+      margin: 0;
+      font-size: 0.95rem;
+      color: var(--muted);
     }
     footer {
       text-align: center;
       padding: 28px 20px;
       font-size: 0.92rem;
-      color: #52606d;
+      color: var(--muted);
     }
   </style>
 </head>
 <body>
+  <nav>
+    <div class="nav-inner">
+      <a class="brand" href="#">Daphne Youth</a>
+      <div class="nav-links">
+        <a href="#hakkimizda">Hakkımızda</a>
+        <a href="#calismalar">Çalışmalar</a>
+        <a href="#projeler">Projeler</a>
+        <a href="#iletisim">İletişim</a>
+      </div>
+    </div>
+  </nav>
+
   <header>
-    <h1>Adınız Soyadınız</h1>
+    <h1>Uluslararası Defne Gençlik ve Eğitim Derneği</h1>
     <p>
-      Okul Yöneticisi • Uluslararası Gençlik ve Eğitim Projeleri Koordinatörü
+      Gençlerin gelişimini, aktif katılımını, kapsayıcı eğitimi ve kültürlerarası
+      iş birliklerini Hatay’dan Avrupa’ya uzanan projelerle destekliyoruz.
     </p>
-    <span class="badge">Hatay • Eğitim, Gençlik &amp; Erasmus+</span>
+    <div class="btn-group">
+      <a class="btn btn-light" href="#projeler">Projeleri İncele</a>
+      <a class="btn btn-outline" href="#iletisim">İletişime Geç</a>
+    </div>
   </header>
 
   <main>
-    <section>
-      <h2>Hakkımda</h2>
+    <section id="hakkimizda">
+      <h2>Hakkımızda</h2>
       <p>
-        Eğitim yönetimi, gençlik çalışmaları, toplumsal katılım ve uluslararası
-        proje koordinasyonu alanlarında aktif olarak görev alıyorum. Yerel
-        kurumlar, belediyeler, sağlık ve eğitim paydaşları ile Avrupa’daki
-        ortak kurumlar arasında köprü kuran projeler geliştirmekte ve yürütmekteyim.
+        Daphne Youth olarak gençlere, eğitimcilere ve yerel topluluklara yönelik
+        ulusal ve uluslararası eğitim, kültür ve gençlik projeleri geliştiriyor ve
+        yürütüyoruz. Yerel kurumlar, sivil toplum kuruluşları ve uluslararası
+        ortaklarla birlikte kapsayıcı ve sürdürülebilir çalışmalar üretiyoruz.
       </p>
     </section>
 
-    <section>
-      <h2>Dernek ve Uluslararası Çalışmalar (Daphne Youth)</h2>
-      <p>
-        Gençlerin aktif katılımını, kapsayıcılığı ve kültürlerarası öğrenmeyi
-        destekleyen çalışmalarda proje koordinasyonu ve kurumsal temsil
-        sorumlulukları üstleniyorum:
-      </p>
-      <ul>
-        <li><strong>Erasmus+ Gençlik ve Eğitim Projeleri:</strong> Uluslararası hareketlilik, eğitim kursları ve ortaklık projelerinin hazırlanması ve uygulanması.</li>
-        <li><strong>Kapsayıcılık ve Toplumsal Etki:</strong> Farklı ülkelerden katılımcıları ve yerel paydaşları bir araya getiren etkinlik ve rehber çalışmaları.</li>
-        <li><strong>Kurumsal İş Birlikleri:</strong> Kamu kurumları, sivil toplum kuruluşları ve uluslararası ortaklarla ortak proje geliştirme.</li>
-      </ul>
-      <a class="link-btn" href="https://www.daphneyouth.com" target="_blank" rel="noopener noreferrer">
-        www.daphneyouth.com Sitesini Ziyaret Et
-      </a>
+    <section id="calismalar">
+      <h2>Temel Çalışma Alanlarımız</h2>
+      <div class="grid-3">
+        <div class="mini-card">
+          <h3>Gençlik &amp; Eğitim</h3>
+          <p>
+            Gençlerin beceri gelişimini, gönüllülüğü ve eğitimde fırsat eşitliğini
+            güçlendiren programlar ve atölyeler.
+          </p>
+        </div>
+        <div class="mini-card">
+          <h3>Uluslararası İş Birlikleri</h3>
+          <p>
+            Avrupa’daki kurum ve kuruluşlarla ortak hareketlilik, eğitim kursları
+            ve ortaklık projeleri.
+          </p>
+        </div>
+        <div class="mini-card">
+          <h3>Kültür &amp; Toplumsal Etki</h3>
+          <p>
+            Yerel kültürel değerleri görünür kılan, toplumsal dayanışmayı ve
+            kapsayıcılığı artıran etkinlikler.
+          </p>
+        </div>
+      </div>
     </section>
 
-    <section>
-      <h2>Eğitim Yönetimi ve Odak Alanlarım</h2>
-      <ul>
-        <li>Okul yönetimi, kurumsal organizasyon ve öğretmenler kurulu süreçlerinin koordinasyonu</li>
-        <li>Proje tasarımı, bütçe/mantıksal çerçeve uyumu ve raporlama</li>
-        <li>Gençlik liderliği, dijital eğitim ve kültürel gelişim girişimleri</li>
-      </ul>
+    <section id="projeler">
+      <h2>Öne Çıkan Projeler ve Girişimler</h2>
+      <div class="grid-3">
+        <div class="mini-card">
+          <h3>Erasmus+ Projeleri</h3>
+          <p>
+            Gençlik değişimleri, eğitim kursları ve uluslararası ortaklıklarla
+            kültürlerarası öğrenme ve kapasite geliştirme çalışmaları.
+          </p>
+        </div>
+        <div class="mini-card">
+          <h3>Eğitim &amp; Dijital Merkezler</h3>
+          <p>
+            Öğrenme ortamlarını destekleyen eğitim modelleri, dijital içerikler ve
+            katılımcı rehber materyalleri.
+          </p>
+        </div>
+        <div class="mini-card">
+          <h3>Kültür &amp; Sanat Sahnesi</h3>
+          <p>
+            Gençlerin üretimini ve sahne deneyimini destekleyen yerel ve bölgesel
+            kültürel buluşmalar.
+          </p>
+        </div>
+      </div>
     </section>
 
-    <section>
+    <section id="iletisim">
       <h2>İletişim</h2>
       <p>
-        Proje ortaklıkları, eğitim iş birlikleri ve kurumsal iletişim için bana ulaşabilirsiniz:
+        Proje ortaklıkları, gönüllülük başvuruları ve kurumsal iletişim için
+        bizimle iletişime geçebilirsiniz.
       </p>
-      <p><strong>E-posta:</strong> ornek@eposta.com</p>
+      <p><strong>Konum:</strong> Defne / Hatay, Türkiye</p>
+      <p><strong>E-posta:</strong> info@daphneyouth.com</p>
+      <p><strong>Web:</strong> www.daphneyouth.com</p>
     </section>
   </main>
 
   <footer>
-    © 2026 • Kişisel Portfolyo ve Proje Vitrini
+    © 2026 Uluslararası Defne Gençlik ve Eğitim Derneği (Daphne Youth) — Taslak Önizleme
   </footer>
 </body>
 </html>
