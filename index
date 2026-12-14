@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kişisel Web Sitesi</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f4f7f5;
+      color: #1f2933;
+      line-height: 1.6;
+    }
+    header {
+      background-color: #1b4332;
+      color: #ffffff;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0 0 10px;
+      font-size: 2.2rem;
+    }
+    header p {
+      margin: 0 auto;
+      max-width: 650px;
+      opacity: 0.92;
+    }
+    main {
+      max-width: 860px;
+      margin: 36px auto;
+      padding: 0 20px;
+      display: grid;
+      gap: 20px;
+    }
+    section {
+      background: #ffffff;
+      padding: 24px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    }
+    h2 {
+      margin-top: 0;
+      color: #1b4332;
+      font-size: 1.3rem;
+    }
+    footer {
+      text-align: center;
+      padding: 24px;
+      font-size: 0.9rem;
+      color: #52606d;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Adınız Soyadınız</h1>
+    <p>Eğitim Yöneticisi • Proje Koordinatörü</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Hakkımda</h2>
+      <p>
+        Eğitim yönetimi, gençlik çalışmaları ve uluslararası proje koordinasyonu
+        alanlarında çalışmalar yürüten bir eğitimci ve proje koordinatörüyüm.
+      </p>
+    </section>
+
+    <section>
+      <h2>Çalışmalar ve Projeler</h2>
+      <p>
+        Eğitim programları, toplumsal gelişim girişimleri ve uluslararası iş
+        birliği projelerinde yer aldım.
+      </p>
+    </section>
+
+    <section>
+      <h2>İletişim</h2>
+      <p>E-posta: ornek@eposta.com</p>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Kişisel Web Sitesi
+  </footer>
+</body>
+</html>
