@@ -3,52 +3,88 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kişisel Web Sitesi</title>
+  <title>Kişisel Portfolyo | Eğitim, Gençlik ve Projeler</title>
   <style>
+    * {
+      box-sizing: border-box;
+    }
     body {
       margin: 0;
-      font-family: Arial, sans-serif;
+      font-family: "Segoe UI", Arial, sans-serif;
       background-color: #f4f7f5;
       color: #1f2933;
-      line-height: 1.6;
+      line-height: 1.65;
     }
     header {
-      background-color: #1b4332;
+      background: linear-gradient(135deg, #1b4332 0%, #2d6a4f 100%);
       color: #ffffff;
-      padding: 60px 20px;
+      padding: 68px 20px;
       text-align: center;
     }
     header h1 {
-      margin: 0 0 10px;
-      font-size: 2.2rem;
+      margin: 0 0 12px;
+      font-size: 2.3rem;
+      letter-spacing: -0.5px;
     }
     header p {
-      margin: 0 auto;
-      max-width: 650px;
-      opacity: 0.92;
+      margin: 0 auto 22px;
+      max-width: 720px;
+      font-size: 1.08rem;
+      opacity: 0.95;
+    }
+    .badge {
+      display: inline-block;
+      background-color: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.9rem;
     }
     main {
-      max-width: 860px;
-      margin: 36px auto;
+      max-width: 920px;
+      margin: 40px auto;
       padding: 0 20px;
       display: grid;
-      gap: 20px;
+      gap: 22px;
     }
     section {
       background: #ffffff;
-      padding: 24px;
-      border-radius: 10px;
-      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+      padding: 28px;
+      border-radius: 12px;
+      box-shadow: 0 3px 14px rgba(27, 67, 50, 0.06);
+      border-left: 4px solid #2d6a4f;
     }
     h2 {
       margin-top: 0;
+      margin-bottom: 12px;
       color: #1b4332;
-      font-size: 1.3rem;
+      font-size: 1.35rem;
+    }
+    ul {
+      margin: 10px 0 0;
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    .link-btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 18px;
+      background-color: #1b4332;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    .link-btn:hover {
+      background-color: #2d6a4f;
     }
     footer {
       text-align: center;
-      padding: 24px;
-      font-size: 0.9rem;
+      padding: 28px 20px;
+      font-size: 0.92rem;
       color: #52606d;
     }
   </style>
@@ -56,34 +92,60 @@
 <body>
   <header>
     <h1>Adınız Soyadınız</h1>
-    <p>Eğitim Yöneticisi • Proje Koordinatörü</p>
+    <p>
+      Okul Yöneticisi • Uluslararası Gençlik ve Eğitim Projeleri Koordinatörü
+    </p>
+    <span class="badge">Hatay • Eğitim, Gençlik &amp; Erasmus+</span>
   </header>
 
   <main>
     <section>
       <h2>Hakkımda</h2>
       <p>
-        Eğitim yönetimi, gençlik çalışmaları ve uluslararası proje koordinasyonu
-        alanlarında çalışmalar yürüten bir eğitimci ve proje koordinatörüyüm.
+        Eğitim yönetimi, gençlik çalışmaları, toplumsal katılım ve uluslararası
+        proje koordinasyonu alanlarında aktif olarak görev alıyorum. Yerel
+        kurumlar, belediyeler, sağlık ve eğitim paydaşları ile Avrupa’daki
+        ortak kurumlar arasında köprü kuran projeler geliştirmekte ve yürütmekteyim.
       </p>
     </section>
 
     <section>
-      <h2>Çalışmalar ve Projeler</h2>
+      <h2>Dernek ve Uluslararası Çalışmalar (Daphne Youth)</h2>
       <p>
-        Eğitim programları, toplumsal gelişim girişimleri ve uluslararası iş
-        birliği projelerinde yer aldım.
+        Gençlerin aktif katılımını, kapsayıcılığı ve kültürlerarası öğrenmeyi
+        destekleyen çalışmalarda proje koordinasyonu ve kurumsal temsil
+        sorumlulukları üstleniyorum:
       </p>
+      <ul>
+        <li><strong>Erasmus+ Gençlik ve Eğitim Projeleri:</strong> Uluslararası hareketlilik, eğitim kursları ve ortaklık projelerinin hazırlanması ve uygulanması.</li>
+        <li><strong>Kapsayıcılık ve Toplumsal Etki:</strong> Farklı ülkelerden katılımcıları ve yerel paydaşları bir araya getiren etkinlik ve rehber çalışmaları.</li>
+        <li><strong>Kurumsal İş Birlikleri:</strong> Kamu kurumları, sivil toplum kuruluşları ve uluslararası ortaklarla ortak proje geliştirme.</li>
+      </ul>
+      <a class="link-btn" href="https://www.daphneyouth.com" target="_blank" rel="noopener noreferrer">
+        www.daphneyouth.com Sitesini Ziyaret Et
+      </a>
+    </section>
+
+    <section>
+      <h2>Eğitim Yönetimi ve Odak Alanlarım</h2>
+      <ul>
+        <li>Okul yönetimi, kurumsal organizasyon ve öğretmenler kurulu süreçlerinin koordinasyonu</li>
+        <li>Proje tasarımı, bütçe/mantıksal çerçeve uyumu ve raporlama</li>
+        <li>Gençlik liderliği, dijital eğitim ve kültürel gelişim girişimleri</li>
+      </ul>
     </section>
 
     <section>
       <h2>İletişim</h2>
-      <p>E-posta: ornek@eposta.com</p>
+      <p>
+        Proje ortaklıkları, eğitim iş birlikleri ve kurumsal iletişim için bana ulaşabilirsiniz:
+      </p>
+      <p><strong>E-posta:</strong> ornek@eposta.com</p>
     </section>
   </main>
 
   <footer>
-    © 2026 Kişisel Web Sitesi
+    © 2026 • Kişisel Portfolyo ve Proje Vitrini
   </footer>
 </body>
 </html>
