@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Codest - Computer Education Website Template</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status"></div>
+    </div>
+    <!-- Spinner End -->
+
+
+    <!-- Navbar Start -->
+    <nav id="mainNav" class="navbar navbar-expand-lg fixed-top" aria-label="Main navigation">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <span class="brand-mark"><i class="fa-solid fa-code"></i></span>Codest
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+            aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+            <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#faq">FAQs</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+                    <a class="btn btn-primary" href="#contact">Start Learning <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- Navbar Start -->
+
+
+    <!-- Hero Start -->
+    <div class="container-fluid bg-light hero py-5" id="home">
+        <div class="container py-5">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="hero-text">
+                        <p class="section-label fw-bold text-dark text-uppercase border rounded mb-0"><i class="fa-solid fa-bolt"></i> Future-ready computer education</p>
+                        <h1 class="display-1 lh-1">Learn tech. <span class="text-primary">Build boldly.</span></h1>
+                        <p class="mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque convallis fermentum urna, vel iaculis urna. Duis non elementum dolor.</p>
+                        <div class="d-flex gap-3 mb-4">
+                            <a href="#courses" class="btn btn-primary">Explore Courses <i class="fa-solid fa-arrow-down ms-1"></i></a>
+                            <a href="#about" class="btn btn-outline-primary">Why Codest?</a>
+                        </div>
+                        <div class="d-flex gap-3 text-dark fw-bold">
+                            <span><i class="fa-solid fa-circle-check text-primary"></i> Project-based</span>
+                            <span><i class="fa-solid fa-circle-check text-primary"></i> Beginner friendly</span>
+                            <span><i class="fa-solid fa-circle-check text-primary"></i> Learn at your pace</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.2s">
+                    <div class="hero-image">
+                        <div class="hero-image-wrap">
+                            <img class="img-fluid" src="img/hero.jpg" alt="">
+                        </div>
+                        <div class="floating-card one">
+                            <h5><i class="fa-solid fa-laptop-code me-1"></i> 42+</h5>
+                            <span>Hands-on lessons</span>
+                        </div>
+                        <div class="floating-card two">
+                            <h5><i class="fa-solid fa-award me-1"></i> Career-ready</h5>
+                            <span>Skills that ship</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Hero End -->
+
+
+    <!-- Stats Start -->
+    <div class="container-fluid pb-5">
+        <div class="container pb-5">
+            <div class="row g-3">
+                <div class="col-6 col-lg-3 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="bg-white text-center border rounded h-100 p-4">
+                        <h1 class="display-4 text-primary" data-toggle="counter-up">1200</h1>
+                        <span class="fw-bold">Learners</span>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3 wow fadeInUp" data-wow-delay="0.2s">
+                    <div class="bg-white text-center border rounded h-100 p-4">
+                        <h1 class="display-4 text-primary" data-toggle="counter-up">58</h1>
+                        <span class="fw-bold">Practical Courses</span>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3 wow fadeInUp" data-wow-delay="0.3s">
+                    <div class="bg-white text-center border rounded h-100 p-4">
+                        <h1 class="display-4 text-primary" data-toggle="counter-up">673</h1>
+                        <span class="fw-bold">Projects Shipped</span>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3 wow fadeInUp" data-wow-delay="0.4s">
+                    <div class="bg-white text-center border rounded h-100 p-4">
+                        <h1 class="display-4 text-primary" data-toggle="counter-up">99</h1>
+                        <span class="fw-bold">Satisfaction</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Stats End -->
+
+
+    <!-- About Start -->
+    <div class="container-fluid bg-white py-5" id="about">
+        <div class="container py-5">
+            <div class="row gx-5 align-items-end mb-4 wow fadeInUp" data-wow-delay="0.1s">
+                <div class="col-lg-7">
+                    <p class="section-label fw-bold text-dark text-uppercase border rounded"><i class="fa-solid fa-home"></i> About Us</p>
+                    <h2 class="display-2">Computer education that feels <span class="text-primary">alive.</span></h2>
+                </div>
+                <div class="col-lg-5">
+                    <p class="ms-lg-auto">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque convallis fermentum urna, vel iaculis urna. Duis non elementum dolor. Quisque efficitur pulvinar hendrerit.</p>
+                </div>
+            </div>
+            <div class="row g-5 mb-5">
+                <div class="col-lg-5 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="position-relative h-100" style="min-height: 400px;">
+                        <img class="position-absolute w-100 h-100 rounded" style="object-fit: cover;" src="img/about.jpg" alt="">
+                    </div>
+                </div>
+                <div class="col-lg-7 wow fadeInUp" data-wow-delay="0.2s">
+                    <div class="bg-light rounded p-4 p-sm-5">
+                        <h3 class="display-3 mb-4">From “I don't know” to “<span class="text-primary">I built this.</span>”</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque convallis fermentum urna, vel iaculis urna. Duis non elementum dolor. Quisque efficitur pulvinar hendrerit. Aenean quam velit, ultrices semper eros pharetra.</p>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus dolor felis, varius eget placerat non, mattis egestas odio. Interdum et malesuada fames ac ante.</p>
+                        <ul class="list-unstyled d-flex flex-column gap-2 mb-0">
+                            <li><i class="fa-solid fa-check text-primary me-2"></i><span class="fw-bold text-dark">Short lessons with clear outcomes</span></li>
+                            <li><i class="fa-solid fa-check text-primary me-2"></i><span class="fw-bold text-dark">Guided practice after every concept</span></li>
+                            <li><i class="fa-solid fa-check text-primary me-2"></i><span class="fw-bold text-dark">Project milestones that show progress</span></li>
+                            <li><i class="fa-solid fa-check text-primary me-2"></i><span class="fw-bold text-dark">Support when you get stuck</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="feature-item bg-light border rounded h-100 p-4">
+                        <div class="btn-square text-dark mb-3"><i class="fa-solid fa-rocket"></i></div>
+                        <h3>Learn by doing</h3>
+                        <span>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque convallis fermentum urna.</span>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 wow fadeInUp" data-wow-delay="0.2s">
+                    <div class="feature-item bg-light border rounded h-100 p-4">
+                        <div class="btn-square text-dark mb-3"><i class="fa-solid fa-people-group"></i></div>
+                        <h3>Friendly community</h3>
+                        <span>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque convallis fermentum urna.</span>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 wow fadeInUp" data-wow-delay="0.3s">
+                    <div class="feature-item bg-light border rounded h-100 p-4">
+                        <div class="btn-square text-dark mb-3"><i class="fa-solid fa-brain"></i></div>
+                        <h3>Modern curriculum</h3>
+                        <span>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque convallis fermentum urna.</span>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3 wow fadeInUp" data-wow-delay="0.4s">
+                    <div class="feature-item bg-light border rounded h-100 p-4">
+                        <div class="btn-square text-dark mb-3"><i class="fa-solid fa-certificate"></i></div>
+                        <h3>Show your work</h3>
+                        <span>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque convallis fermentum urna.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- About End -->
+
+
+    <!-- Courses Start -->
+    <div class="container-fluid py-5" id="courses">
+        <div class="container py-5">
+            <div class="text-center mb-5 wow fadeInUp" data-wow-delay="0.1s">
+                <p class="section-label fw-bold text-dark text-uppercase border rounded"><i class="fa-solid fa-book"></i> Popular learning paths</p>
+                <h2 class="display-2">Pick a skill. <span class="text-primary">Start building.</span></h2>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque convallis fermentum urna.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="course-item overflow-hidden bg-white border rounded h-100">
+                        <img class="img-fluid w-100" src="img/courses-1.jpg" alt="">
+                        <div class="p-4">
+                            <div class="d-flex justify-content-between mb-3">
+                                <span class="section-label fw-bold text-dark text-uppercase border rounded">Beginner</span>
+                                <span><i class="fa-regular fa-clock text-primary"></i> 6 weeks</span>
+                            </div>
+                            <h3>Web Design Foundations</h3>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque convallis fermentum urna.</p>
+                            <a href="#" class="btn btn-sm btn-outline-primary py-2 px-4">View Course <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 wow fadeInUp" data-wow-delay="0.2s">
+                    <div class="course-item overflow-hidden bg-white border rounded h-100">
+                        <img class="img-fluid w-100" src="img/courses-2.jpg" alt="">
+                        <div class="p-4">
+                            <div class="d-flex justify-content-between mb-3">
+                                <span class="section-label fw-bold text-dark text-uppercase border rounded">Intermediate</span>
+                                <span><i class="fa-regular fa-clock text-primary"></i> 8 weeks</span>
+                            </div>
+                            <h3>JavaScript in Practice</h3>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque convallis fermentum urna.</p>
+                            <a href="#" class="btn btn-sm btn-outline-primary py-2 px-4">View Course <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 wow fadeInUp" data-wow-delay="0.3s">
+                    <div class="course-item overflow-hidden bg-white border rounded h-100">
+                        <img class="img-fluid w-100" src="img/courses-3.jpg" alt="">
+                        <div class="p-4">
+                            <div class="d-flex justify-content-between mb-3">
+                                <span class="section-label fw-bold text-dark text-uppercase border rounded">Beginner+</span>
+                                <span><i class="fa-regular fa-clock text-primary"></i> 7 weeks</span>
+                            </div>
+                            <h3>Python Problem Solving</h3>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque convallis fermentum urna.</p>
+                            <a href="#" class="btn btn-sm btn-outline-primary py-2 px-4">View Course <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Courses End -->
+
+
+    <!-- CTA Start -->
+    <div class="container-fluid parallax-cta py-5">
+        <div class="container py-5">
+            <div class="row justify-content-center">
+                <div class="col-lg-7 text-center text-white wow fadeInUp" data-wow-delay="0.1s">
+                    <p class="section-label fw-bold text-dark text-uppercase border rounded text-white"><i class="fa-solid fa-trophy"></i> Your next skill starts here</p>
+                    <h2 class="display-2 text-white">Turn curiosity into capability.</h2>
+                    <p class="fs-5 text-white">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque convallis fermentum urna.</p>
+                    <a href="#pricing" class="btn btn-primary mt-3">See Learning Plans <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- CTA End -->
+
+
+    <!-- Pricing Start -->
+    <div class="container-fluid py-5" id="pricing">
+        <div class="container py-5">
+            <div class="text-center mb-5 wow fadeInUp" data-wow-delay="0.1s">
+                <p class="section-label fw-bold text-dark text-uppercase border rounded"><i class="fa-solid fa-dollar"></i> Simple plans</p>
+                <h2 class="display-2">Choose your <span class="text-primary">learning pace.</span></h2>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque convallis fermentum urna.</p>
+            </div>
+            <div class="row g-4 align-items-center">
+                <div class="col-md-6 col-lg-4 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="price-item bg-white border rounded">
+                        <span class="section-label fw-bold text-dark text-uppercase border rounded mb-3">Starter</span>
+                        <h2>Explore</h2>
+                        <div class="price">$19 <small>/ month</small></div>
+                        <ul class="list-unstyled d-flex flex-column gap-3 mb-4">
+                            <li><i class="fa-solid fa-check text-primary me-2"></i><span class="fw-bold text-dark">1 learning path</span></li>
+                            <li><i class="fa-solid fa-check text-primary me-2"></i><span class="fw-bold text-dark">Project exercises</span></li>
+                            <li><i class="fa-solid fa-check text-primary me-2"></i><span class="fw-bold text-dark">Community access</span></li>
+                            <li><i class="fa-solid fa-check text-primary me-2"></i><span class="fw-bold text-dark">Progress tracking</span></li>
+                        </ul>
+                        <a href="#" class="btn btn-outline-primary w-100">Choose Explore</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 wow fadeInUp" data-wow-delay="0.2s">
+                    <div class="price-item featured bg-white border rounded">
+                        <span class="popular">Most popular</span>
+                        <span class="section-label fw-bold text-dark text-uppercase border rounded mb-3">Builder</span>
+                        <h2>Build</h2>
+                        <div class="price">$39 <small>/ month</small></div>
+                        <ul class="list-unstyled d-flex flex-column gap-3 mb-4">
+                            <li><i class="fa-solid fa-check text-primary me-2"></i><span class="fw-bold text-dark">All core courses</span></li>
+                            <li><i class="fa-solid fa-check text-primary me-2"></i><span class="fw-bold text-dark">Portfolio projects</span></li>
+                            <li><i class="fa-solid fa-check text-primary me-2"></i><span class="fw-bold text-dark">Mentor Q&A sessions</span></li>
+                            <li><i class="fa-solid fa-check text-primary me-2"></i><span class="fw-bold text-dark">Project feedback</span></li>
+                        </ul>
+                        <a href="#" class="btn btn-primary w-100">Choose Build</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 wow fadeInUp" data-wow-delay="0.3s">
+                    <div class="price-item bg-white border rounded">
+                        <span class="section-label fw-bold text-dark text-uppercase border rounded mb-3">Pro</span>
+                        <h2>Launch</h2>
+                        <div class="price">$69 <small>/ month</small></div>
+                        <ul class="list-unstyled d-flex flex-column gap-3 mb-4">
+                            <li><i class="fa-solid fa-check text-primary me-2"></i><span class="fw-bold text-dark">Everything in Build</span></li>
+                            <li><i class="fa-solid fa-check text-primary me-2"></i><span class="fw-bold text-dark">Advanced learning paths</span></li>
+                            <li><i class="fa-solid fa-check text-primary me-2"></i><span class="fw-bold text-dark">1-to-1 career review</span></li>
+                            <li><i class="fa-solid fa-check text-primary me-2"></i><span class="fw-bold text-dark">Priority support</span></li>
+                        </ul>
+                        <a href="#" class="btn btn-outline-primary w-100">Choose Launch</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Pricing End -->
+
+
+    <!-- Testimonial Start -->
+    <div class="container-fluid bg-white py-5" id="testimonial">
+        <div class="container py-5">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <p class="section-label fw-bold text-dark text-uppercase border rounded"><i class="fa-solid fa-quote-right"></i> Testimonial</p>
+                    <h2 class="display-2">Small wins become <span class="text-primary">big momentum.</span></h2>
+                    <span>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque convallis fermentum urna, vel iaculis urna. Duis non elementum dolor. Quisque efficitur pulvinar hendrerit. Aenean quam velit, ultrices semper eros pharetra.</span>
+                </div>
+                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.2s">
+                    <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <div class="testimonial-item bg-light border rounded">
+                                    <div class="d-flex text-primary mb-3">
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+                                    </div>
+                                    <p class="fs-3">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque convallis urna, vel iaculis urna. Duis non dolor efficitur pulvinar hendrerit.</p>
+                                    <div class="d-flex align-items-center gap-3">
+                                        <img class="img-fluid" src="img/testimonial-1.jpg" alt="">
+                                        <div>
+                                            <h5>Olivia Bennett</h5>
+                                            <span>Web Designer</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="testimonial-item bg-light border rounded">
+                                    <div class="d-flex text-primary mb-3">
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+                                    </div>
+                                    <p class="fs-3">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque convallis urna, vel iaculis urna. Duis non dolor efficitur pulvinar hendrerit.</p>
+                                    <div class="d-flex align-items-center gap-3">
+                                        <img class="img-fluid" src="img/testimonial-2.jpg" alt="">
+                                        <div>
+                                            <h5>Michael Carter</h5>
+                                            <span>Freelance Creator</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="carousel-item">
+                                <div class="testimonial-item bg-light border rounded">
+                                    <div class="d-flex text-primary mb-3">
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+                                        <i class="fa fa-star"></i>
+                                    </div>
+                                    <p class="fs-3">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque convallis urna, vel iaculis urna. Duis non dolor efficitur pulvinar hendrerit.</p>
+                                    <div class="d-flex align-items-center gap-3">
+                                        <img class="img-fluid" src="img/testimonial-3.jpg" alt="">
+                                        <div>
+                                            <h5>Daniel Foster</h5>
+                                            <span class="text-muted">Science Student</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev" aria-label="Previous testimonial">
+                            <i class="fa-solid fa-arrow-left"></i>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next" aria-label="Next testimonial">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Testimonial End -->
+
+
+    <!-- Gallery Start -->
+    <div class="container-fluid py-5" id="gallery">
+        <div class="container py-5">
+            <div class="text-center mb-5 wow fadeInUp" data-wow-delay="0.1s">
+                <p class="section-label fw-bold text-dark text-uppercase border rounded"><i class="fa-solid fa-image"></i> Inside Codest</p>
+                <h2 class="display-2">Learn. <span class="text-primary">Collaborate.</span> Create.</h2>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque convallis fermentum urna.</p>
+            </div>
+            <div class="row g-3">
+                <div class="col-md-4 wow fadeInUp" data-wow-delay="0.1s">
+                    <a class="gallery-item rounded" href="img/gallery-1.jpg" data-lightbox="gallery">
+                        <img class="img-fluid w-100" src="img/gallery-1.jpg" alt="">
+                    </a>
+                </div>
+                <div class="col-md-4 wow fadeInUp" data-wow-delay="0.2s">
+                    <a class="gallery-item rounded" href="img/gallery-2.jpg" data-lightbox="gallery">
+                        <img class="img-fluid w-100" src="img/gallery-2.jpg" alt="">
+                    </a>
+                </div>
+                <div class="col-md-4 wow fadeInUp" data-wow-delay="0.3s">
+                    <a class="gallery-item rounded" href="img/gallery-3.jpg" data-lightbox="gallery">
+                        <img class="img-fluid w-100" src="img/gallery-3.jpg" alt="">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Gallery End -->
+
+
+    <!-- FAQs Start -->
+    <div class="container-fluid bg-white py-5" id="faq">
+        <div class="container py-5">
+            <div class="text-center mb-5 wow fadeInUp" data-wow-delay="0.1s">
+                <p class="section-label fw-bold text-dark text-uppercase border rounded"><i class="fa-solid fa-question-circle"></i> Questions, answered</p>
+                <h2 class="display-2">Before you <span class="text-primary">start.</span></h2>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque convallis fermentum urna.</p>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="accordion" id="faqAccordion">
+                        <div class="accordion-item border rounded mb-3 wow fadeInUp" data-wow-delay="0.1s">
+                            <div class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">
+                                    <h5 class="mb-0">Do I need previous coding experience?</h5>
+                                </button>
+                            </div>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus dolor felis, varius eget placerat non, mattis egestas odio. Interdum et malesuada fames ac ante ipsum primis in faucibus.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item border rounded mb-3 wow fadeInUp" data-wow-delay="0.1s">
+                            <div class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
+                                    <h5 class="mb-0">Can I learn online?</h5>
+                                </button>
+                            </div>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus dolor felis, varius eget placerat non, mattis egestas odio. Interdum et malesuada fames ac ante ipsum primis in faucibus.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item border rounded mb-3 wow fadeInUp" data-wow-delay="0.1s">
+                            <div class="accordion-header">
+                                <button class="accordion-button h3 mb-0 collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
+                                    <h5 class="mb-0">Can I learn on a phone or tablet?</h5>
+                                </button>
+                            </div>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus dolor felis, varius eget placerat non, mattis egestas odio. Interdum et malesuada fames ac ante ipsum primis in faucibus.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item border rounded mb-3 wow fadeInUp" data-wow-delay="0.1s">
+                            <div class="accordion-header">
+                                <button class="accordion-button h3 mb-0 collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">
+                                    <h5 class="mb-0">Do the courses include projects?</h5>
+                                </button>
+                            </div>
+                            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus dolor felis, varius eget placerat non, mattis egestas odio. Interdum et malesuada fames ac ante ipsum primis in faucibus.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item border rounded mb-0 wow fadeInUp" data-wow-delay="0.1s">
+                            <div class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5" aria-expanded="false" aria-controls="faq5">
+                                    <h5 class="mb-0">Can I cancel my subscription?</h5>
+                                </button>
+                            </div>
+                            <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus dolor felis, varius eget placerat non, mattis egestas odio. Interdum et malesuada fames ac ante ipsum primis in faucibus.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- FAQs End -->
+
+
+    <!-- Contact Start -->
+    <div class="container-fluid py-5" id="contact">
+        <div class="container py-5">
+            <div class="row g-4">
+                <div class="col-lg-5 wow fadeInUp" data-wow-delay="0.1s">
+                    <p class="section-label fw-bold text-dark text-uppercase border rounded"><i class="fa-solid fa-phone"></i> Let's talk</p>
+                    <h2 class="display-2">Ready to <span class="text-primary">start?</span> Let's talk.</h2>
+                    <p class="mb-4">The contact form is currently inactive. Get a functional and working contact form with Ajax & PHP in a few minutes. Just copy and paste the files, add a little code and you're done. <a href="https://htmlcodex.com/contact-form" class="fw-bold">Download Now</a>.</p>
+                    <div class="contact-item h-auto bg-white rounded border">
+                        <div class="d-flex gap-3 mb-3">
+                            <div class="btn-lg-square">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h6>Email</h6>
+                                <a class="text-body" href="mailto:info@example.com">info@example.com</a>
+                            </div>
+                        </div>
+                        <div class="d-flex gap-3 mb-3">
+                            <div class="btn-lg-square">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <h6>Phone</h6>
+                                <a class="text-body" href="tel:+0123456789">+0123456789</a>
+                            </div>
+                        </div>
+                        <div class="d-flex gap-3">
+                            <div class="btn-lg-square">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h6>Address</h6>
+                                <span>123 Street, New York, USA</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7 wow fadeInUp" data-wow-delay="0.2s">
+                    <div class="contact-item bg-white rounded border">
+                        <form>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label class="form-label">Full name</label>
+                                    <input class="form-control" type="text" placeholder="Your name">
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Email address</label>
+                                    <input class="form-control" type="email" placeholder="info@example.com">
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">I'm interested in</label>
+                                    <select class="form-select">
+                                        <option>Select a course</option>
+                                        <option>Web Design Foundations</option>
+                                        <option>JavaScript in Practice</option>
+                                        <option>Python for Problem Solving</option>
+                                        <option>Not sure yet</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Phone (optional)</label>
+                                    <input class="form-control" type="tel" placeholder="+0123456789">
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label">Message</label>
+                                    <textarea class="form-control" rows="5" placeholder="Tell us what you want to learn..."></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <button class="btn btn-primary">Send Message <i class="fa-solid fa-paper-plane ms-1"></i></button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Contact End -->
+
+
+    <!-- Newsletter Start -->
+    <div class="container-fluid newsletter py-5">
+        <div class="container text-center py-5 wow fadeInUp" data-wow-delay="0.1s">
+            <p class="section-label fw-bold text-dark text-uppercase border rounded"><i class="fa-solid fa-envelope"></i> Stay curious</p>
+            <h2 class="display-2">Get learning tips in <span class="text-primary">your inbox.</span></h2>
+            <p class="mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque convallis fermentum urna.</p>
+            <form class="newsletter-form rounded">
+                <input type="email" placeholder="Enter your email address">
+                <button class="btn btn-primary">Subscribe <i class="fa-solid fa-arrow-right ms-1"></i></button>
+            </form>
+        </div>
+    </div>
+    <!-- Newsletter End -->
+
+
+    <!-- Footer Start -->
+    <div class="container-fluid bg-dark footer py-5">
+        <div class="container pt-5 wow fadeInUp" data-wow-delay="0.1s">
+            <div class="row g-5">
+                <div class="col-lg-4">
+                    <a class="navbar-brand text-white mb-3" href="#home">
+                        <span class="brand-mark"><i class="fa-solid fa-code"></i></span>Codest
+                    </a>
+                    <p class="mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus dolor felis, varius eget placerat non, mattis egestas odio.</p>
+                    <div class="d-flex gap-2">
+                        <a class="btn btn-square btn-primary" href="#">
+                            <i class="fab fa-x-twitter"></i>
+                        </a>
+                        <a class="btn btn-square btn-primary" href="#">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a class="btn btn-square btn-primary" href="#">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a class="btn btn-square btn-primary" href="#">
+                            <i class="fab fa-pinterest-p"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h5 class="text-white mb-4">Explore</h5>
+                    <ul class="list-unstyled mb-0">
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Courses</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">FAQs</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h5 class="text-white mb-4">Explore</h5>
+                    <ul class="list-unstyled mb-0">
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Courses</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">FAQs</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="text-white mb-4">Get in Touch</h5>
+                    <p><i class="fa fa-phone-alt text-primary pt-1 me-2"></i>+012 345 67890</p>
+                    <p><i class="fa fa-envelope-open text-primary pt-1 me-2"></i>info@example.com</p>
+                    <p><i class="fa fa-map-marker-alt text-primary pt-1 me-2"></i>123 Street, New York, USA</p>
+                    <p class="mb-0"><i class="fa fa-globe text-primary pt-1 me-2"></i>www.example.com</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+
+    <!-- copyright Start -->
+    <div class="container-fluid copyright border-top bg-dark py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    &copy; <a href="#">Your Site Name</a>, All Right Reserved.
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <!--/*** The author’s attribution link below must remain intact on your website. ***/-->
+                    <!--/*** If you wish to remove this credit link, please purchase a Credit Removal License from "https://htmlcodex.com/credit-removal". ***/-->
+                    Designed By <a href="https://htmlcodex.com">HTML Codex</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- copyright End -->
+
+
+    <!-- Back to top -->
+    <button id="backToTop" class="btn btn-lg-square btn-primary back-to-top" type="button">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/lightbox/js/lightbox.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
