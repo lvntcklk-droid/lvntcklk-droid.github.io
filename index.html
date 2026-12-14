@@ -3,259 +3,386 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Daphne Youth | Uluslararası Defne Gençlik ve Eğitim Derneği</title>
+  <title>Defne Gençlik | Uluslararası Defne Gençlik Eğitim Derneği</title>
   <style>
     :root {
-      --primary: #1b4332;
-      --secondary: #2d6a4f;
-      --bg: #f4f7f5;
-      --card: #ffffff;
+      --pink: #f45d96;
+      --pink-dark: #d9467e;
+      --green: #1b4332;
+      --green-soft: #e8f3ee;
+      --gray-bg: #d9dadb;
+      --dark-bar: #2b303a;
       --text: #1f2933;
-      --muted: #52606d;
+      --white: #ffffff;
     }
     * {
       box-sizing: border-box;
     }
-    html {
-      scroll-behavior: smooth;
-    }
     body {
       margin: 0;
-      font-family: "Segoe UI", Arial, sans-serif;
-      background-color: var(--bg);
+      font-family: Georgia, "Times New Roman", serif;
       color: var(--text);
+      background-color: var(--white);
       line-height: 1.65;
     }
-    nav {
-      background-color: #ffffff;
-      border-bottom: 1px solid #e2e8e4;
+    /* En üst pembe duyuru/kurum şeridi */
+    .top-announcement {
+      background-color: var(--pink);
+      color: #111111;
+      text-align: center;
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 8px 16px;
+      letter-spacing: 0.5px;
+    }
+    /* Üst Menü */
+    header {
+      background-color: var(--white);
+      border-bottom: 1px solid #e5e7eb;
       position: sticky;
       top: 0;
       z-index: 100;
     }
-    .nav-inner {
-      max-width: 1040px;
+    .nav-container {
+      max-width: 1120px;
       margin: 0 auto;
-      padding: 14px 20px;
+      padding: 12px 20px;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      gap: 14px;
     }
-    .brand {
-      font-weight: 700;
-      color: var(--primary);
-      text-decoration: none;
-      font-size: 1.05rem;
-    }
-    .nav-links {
+    .logo-area {
       display: flex;
-      flex-wrap: wrap;
-      gap: 18px;
-    }
-    .nav-links a {
+      align-items: center;
+      gap: 10px;
       text-decoration: none;
       color: var(--text);
-      font-size: 0.95rem;
-      font-weight: 500;
+      font-size: 1.15rem;
+      font-weight: 600;
     }
-    .nav-links a:hover {
-      color: var(--secondary);
+    .logo-circle {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background-color: var(--green);
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: Arial, sans-serif;
+      font-size: 0.85rem;
+      font-weight: 700;
     }
-    header {
-      background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
-      color: #ffffff;
-      padding: 76px 20px;
-      text-align: center;
-    }
-    header h1 {
-      margin: 0 auto 14px;
-      max-width: 820px;
-      font-size: 2.25rem;
-      line-height: 1.25;
-    }
-    header p {
-      margin: 0 auto 26px;
-      max-width: 720px;
-      font-size: 1.08rem;
-      opacity: 0.95;
-    }
-    .btn-group {
+    nav {
       display: flex;
       flex-wrap: wrap;
-      justify-content: center;
-      gap: 12px;
-    }
-    .btn {
-      display: inline-block;
-      padding: 11px 20px;
-      border-radius: 8px;
-      text-decoration: none;
-      font-weight: 600;
+      gap: 20px;
+      font-family: Arial, sans-serif;
       font-size: 0.95rem;
     }
-    .btn-light {
-      background-color: #ffffff;
-      color: var(--primary);
+    nav a {
+      text-decoration: none;
+      color: #374151;
+      font-weight: 500;
     }
-    .btn-outline {
-      border: 1px solid rgba(255, 255, 255, 0.65);
-      color: #ffffff;
+    nav a.active,
+    nav a:hover {
+      color: #000000;
+      font-weight: 700;
     }
-    main {
-      max-width: 1040px;
-      margin: 44px auto;
-      padding: 0 20px;
-      display: grid;
-      gap: 24px;
+    /* Kahraman / Giriş Alanı */
+    .hero {
+      background: radial-gradient(circle at center, #eef7f1 0%, #ffffff 75%);
+      padding: 64px 20px 56px;
+      text-align: center;
+      border-bottom: 1px solid #eef2f0;
     }
-    section {
-      background: var(--card);
+    .hero p {
+      max-width: 820px;
+      margin: 0 auto;
+      font-size: 1.32rem;
+      font-weight: 700;
+      color: #1f2937;
+    }
+    /* Son Duyurular Bandı */
+    .news-wrapper {
+      background-color: #d9dadb;
+      padding: 18px 20px 0;
+    }
+    .news-bar {
+      max-width: 960px;
+      margin: 0 auto;
+      background-color: var(--dark-bar);
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      border-radius: 4px;
+      overflow: hidden;
+      font-family: Arial, sans-serif;
+      font-size: 0.92rem;
+    }
+    .news-label {
+      background-color: #e63946;
+      color: var(--white);
+      font-weight: 700;
+      padding: 10px 18px;
+      white-space: nowrap;
+    }
+    .news-text {
+      padding: 10px 18px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    /* Fotoğraf Galerisi / Slayt Alanı */
+    .gallery-section {
+      background-color: var(--white);
+      padding: 24px 20px 30px;
+      text-align: center;
+    }
+    .slider-box {
+      max-width: 960px;
+      margin: 0 auto;
+      background: linear-gradient(135deg, #1b4332, #2d6a4f);
+      color: var(--white);
+      border-radius: 8px;
+      min-height: 320px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
       padding: 30px;
-      border-radius: 12px;
-      box-shadow: 0 3px 14px rgba(27, 67, 50, 0.06);
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
     }
-    h2 {
-      margin-top: 0;
-      margin-bottom: 14px;
-      color: var(--primary);
+    .slider-box h3 {
+      margin: 0 0 8px;
       font-size: 1.4rem;
     }
-    .grid-3 {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 18px;
-      margin-top: 14px;
-    }
-    .mini-card {
-      background: var(--bg);
-      padding: 20px;
-      border-radius: 10px;
-      border-top: 3px solid var(--secondary);
-    }
-    .mini-card h3 {
-      margin: 0 0 8px;
-      font-size: 1.08rem;
-      color: var(--primary);
-    }
-    .mini-card p {
+    .slider-box p {
       margin: 0;
+      font-family: Arial, sans-serif;
+      opacity: 0.9;
       font-size: 0.95rem;
-      color: var(--muted);
     }
-    footer {
+    .dots {
+      margin-top: 12px;
+      display: flex;
+      justify-content: center;
+      gap: 6px;
+    }
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #cbd5e1;
+    }
+    .dot.active {
+      background: #111827;
+    }
+    /* Misyonumuz & Vizyonumuz */
+    .mission-vision {
+      background-color: var(--gray-bg);
+      padding: 46px 20px 56px;
+    }
+    .mv-grid {
+      max-width: 980px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 44px;
       text-align: center;
-      padding: 28px 20px;
-      font-size: 0.92rem;
-      color: var(--muted);
+    }
+    .mv-icon-box {
+      width: 150px;
+      height: 110px;
+      margin: 0 auto 18px;
+      background-color: var(--pink);
+      color: var(--white);
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.6rem;
+      box-shadow: 0 4px 12px rgba(244, 93, 150, 0.28);
+    }
+    .mv-card h2 {
+      margin: 0 0 14px;
+      font-size: 1.55rem;
+      color: #111827;
+    }
+    .mv-card p {
+      margin: 0;
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: #1f2937;
+    }
+    /* Ara Pembe Şerit */
+    .pink-divider {
+      background-color: var(--pink);
+      height: 70px;
+    }
+    /* Orta Beyaz Alan (Duyurular/Projeler için genişletilebilir alan) */
+    .spacer-section {
+      background-color: var(--white);
+      padding: 48px 20px;
+      text-align: center;
+    }
+    .spacer-inner {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+    .spacer-inner h2 {
+      margin-top: 0;
+      color: var(--green);
+    }
+    /* Alt Bilgi (İletişim & Hakkında) */
+    footer {
+      background-color: var(--pink);
+      color: var(--white);
+      padding: 44px 20px 24px;
+    }
+    .footer-grid {
+      max-width: 980px;
+      margin: 0 auto 28px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 36px;
+    }
+    footer h3 {
+      margin: 0 0 14px;
+      font-size: 1.35rem;
+    }
+    footer p {
+      margin: 0 0 10px;
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+    .social-row {
+      background-color: var(--white);
+      padding: 14px;
+      text-align: center;
+      font-family: Arial, sans-serif;
+      font-size: 0.9rem;
+      color: #374151;
     }
   </style>
 </head>
 <body>
-  <nav>
-    <div class="nav-inner">
-      <a class="brand" href="#">Daphne Youth</a>
-      <div class="nav-links">
-        <a href="#hakkimizda">Hakkımızda</a>
-        <a href="#calismalar">Çalışmalar</a>
-        <a href="#projeler">Projeler</a>
-        <a href="#iletisim">İletişim</a>
-      </div>
-    </div>
-  </nav>
+
+  <div class="top-announcement">
+    ULUSLARARASI DEFNE GENÇLİK EĞİTİM DERNEĞİ
+  </div>
 
   <header>
-    <h1>Uluslararası Defne Gençlik ve Eğitim Derneği</h1>
-    <p>
-      Gençlerin gelişimini, aktif katılımını, kapsayıcı eğitimi ve kültürlerarası
-      iş birliklerini Hatay’dan Avrupa’ya uzanan projelerle destekliyoruz.
-    </p>
-    <div class="btn-group">
-      <a class="btn btn-light" href="#projeler">Projeleri İncele</a>
-      <a class="btn btn-outline" href="#iletisim">İletişime Geç</a>
+    <div class="nav-container">
+      <a class="logo-area" href="#">
+        <span class="logo-circle">DG</span>
+        <span>Defne Gençlik</span>
+      </a>
+      <nav>
+        <a class="active" href="#">Ana Sayfa</a>
+        <a href="#duyurular">Duyurular</a>
+        <a href="#projeler">Proje Arşivimiz</a>
+        <a href="#erasmus">Erasmus+ Projelerimiz</a>
+        <a href="#iletisim">İletişim</a>
+      </nav>
     </div>
   </header>
 
-  <main>
-    <section id="hakkimizda">
-      <h2>Hakkımızda</h2>
-      <p>
-        Daphne Youth olarak gençlere, eğitimcilere ve yerel topluluklara yönelik
-        ulusal ve uluslararası eğitim, kültür ve gençlik projeleri geliştiriyor ve
-        yürütüyoruz. Yerel kurumlar, sivil toplum kuruluşları ve uluslararası
-        ortaklarla birlikte kapsayıcı ve sürdürülebilir çalışmalar üretiyoruz.
-      </p>
-    </section>
+  <section class="hero">
+    <p>
+      2015 yılından bu yana Hatay’da gençlerin gelişimini desteklemek, aktif
+      vatandaşlığı teşvik etmek ve toplumsal dayanışmayı büyütmek için Erasmus+
+      projeleri, çevre hareketleri ve sosyal entegrasyon çalışmaları yürütüyoruz.
+    </p>
+  </section>
 
-    <section id="calismalar">
-      <h2>Temel Çalışma Alanlarımız</h2>
-      <div class="grid-3">
-        <div class="mini-card">
-          <h3>Gençlik &amp; Eğitim</h3>
-          <p>
-            Gençlerin beceri gelişimini, gönüllülüğü ve eğitimde fırsat eşitliğini
-            güçlendiren programlar ve atölyeler.
-          </p>
-        </div>
-        <div class="mini-card">
-          <h3>Uluslararası İş Birlikleri</h3>
-          <p>
-            Avrupa’daki kurum ve kuruluşlarla ortak hareketlilik, eğitim kursları
-            ve ortaklık projeleri.
-          </p>
-        </div>
-        <div class="mini-card">
-          <h3>Kültür &amp; Toplumsal Etki</h3>
-          <p>
-            Yerel kültürel değerleri görünür kılan, toplumsal dayanışmayı ve
-            kapsayıcılığı artıran etkinlikler.
-          </p>
-        </div>
+  <div class="news-wrapper" id="duyurular">
+    <div class="news-bar">
+      <div class="news-label">SON DUYURULAR</div>
+      <div class="news-text">📌 KA210 Projemiz Tamamlandı. Detaylar duyuru sayfasında. 📢</div>
+    </div>
+  </div>
+
+  <section class="gallery-section">
+    <div class="slider-box">
+      <h3>Etkinlik ve Proje Fotoğrafları</h3>
+      <p>Buraya dernek etkinliklerinizden fotoğraflar veya otomatik geçişli slayt ekleyeceğiz.</p>
+    </div>
+    <div class="dots">
+      <span class="dot"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+      <span class="dot active"></span>
+    </div>
+  </section>
+
+  <section class="mission-vision">
+    <div class="mv-grid">
+      <div class="mv-card">
+        <div class="mv-icon-box">🎯</div>
+        <h2>Misyonumuz</h2>
+        <p>
+          Yerel, ulusal ve uluslararası platformlarda gençlerin potansiyellerini en
+          üst seviyeye çıkarmayı hedefleyen; çevre bilinci, kültür, sanat, insan
+          hakları ve toplumsal entegrasyon alanlarında yenilikçi ve sürdürülebilir
+          modeller üreten, uluslararası hibe projeleri ve stratejik ortaklıklar
+          aracılığıyla toplumsal değişime öncülük eden, sivil toplum sektöründe
+          örnek gösterilen öncü bir gençlik kuruluşu olmaktır.
+        </p>
       </div>
-    </section>
 
-    <section id="projeler">
-      <h2>Öne Çıkan Projeler ve Girişimler</h2>
-      <div class="grid-3">
-        <div class="mini-card">
-          <h3>Erasmus+ Projeleri</h3>
-          <p>
-            Gençlik değişimleri, eğitim kursları ve uluslararası ortaklıklarla
-            kültürlerarası öğrenme ve kapasite geliştirme çalışmaları.
-          </p>
-        </div>
-        <div class="mini-card">
-          <h3>Eğitim &amp; Dijital Merkezler</h3>
-          <p>
-            Öğrenme ortamlarını destekleyen eğitim modelleri, dijital içerikler ve
-            katılımcı rehber materyalleri.
-          </p>
-        </div>
-        <div class="mini-card">
-          <h3>Kültür &amp; Sanat Sahnesi</h3>
-          <p>
-            Gençlerin üretimini ve sahne deneyimini destekleyen yerel ve bölgesel
-            kültürel buluşmalar.
-          </p>
-        </div>
+      <div class="mv-card">
+        <div class="mv-icon-box">🧩</div>
+        <h2>Vizyonumuz</h2>
+        <p>
+          Gençlerin toplumsal ve kültürel hayata aktif katılımını desteklemek
+          amacıyla; çevre bilincini sanat ve gönüllülükle birleştiren projeler
+          geliştirmek, dezavantajlı grupların ve mültecilerin sosyal ve mental
+          uyum süreçlerine katkı sağlamak, uluslararası paydaşlar ve kamu
+          kurumlarıyla güçlü iş birlikleri kurarak gençlik eğitimi, kültürler arası
+          diyalog ve dayanışma odağında toplumsal fayda yaratan sürdürülebilir
+          faaliyetler yürütmektir.
+        </p>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section id="iletisim">
-      <h2>İletişim</h2>
-      <p>
-        Proje ortaklıkları, gönüllülük başvuruları ve kurumsal iletişim için
-        bizimle iletişime geçebilirsiniz.
-      </p>
-      <p><strong>Konum:</strong> Defne / Hatay, Türkiye</p>
-      <p><strong>E-posta:</strong> info@daphneyouth.com</p>
-      <p><strong>Web:</strong> www.daphneyouth.com</p>
-    </section>
-  </main>
+  <div class="pink-divider"></div>
 
-  <footer>
-    © 2026 Uluslararası Defne Gençlik ve Eğitim Derneği (Daphne Youth) — Taslak Önizleme
+  <section class="spacer-section" id="projeler">
+    <div class="spacer-inner">
+      <h2>Öne Çıkan Çalışmalar ve Projeler</h2>
+      <p>İsterseniz bu beyaz alana güncel projelerinizi, duyurularınızı veya haber kartlarınızı ekleyebiliriz.</p>
+    </div>
+  </section>
+
+  <footer id="iletisim">
+    <div class="footer-grid">
+      <div>
+        <h3>İletişim</h3>
+        <p>✉️ daphneyouth@gmail.com | daphneyouthpr@gmail.com</p>
+        <p>📍 Değirmenyolu Mah. Atatürk Cad. No:85 Defne / Hatay / TÜRKİYE</p>
+      </div>
+      <div>
+        <h3>Hakkında</h3>
+        <p>
+          Derneğimiz, gönüllü yüreklerin bir araya gelerek toplumda umut yaratma
+          arzusundan doğdu. Şeffaf yönetim anlayışımız, özverili ekibimiz ve
+          destekçilerimizle ihtiyacı olan her alanda sürdürülebilir çözümler
+          üretmek için çalışıyoruz.
+        </p>
+      </div>
+    </div>
   </footer>
+
+  <div class="social-row">
+    Facebook • Twitter / X • Instagram
+  </div>
+
 </body>
 </html>
